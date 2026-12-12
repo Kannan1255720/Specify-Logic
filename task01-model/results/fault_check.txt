@@ -1,3 +1,0 @@
-async reset: CAUGHT
-hold on disable: CAUGHT
-OR instead of AND: CAUGHT
