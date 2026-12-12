@@ -1,0 +1,27 @@
+VCD info: dumpfile results/controller.vcd opened for output.
+power-up reset: expected=0 observed=0 PASS
+T1 truth-table row: expected=0 observed=0 PASS
+T2 truth-table row: expected=0 observed=0 PASS
+T3 truth-table row: expected=0 observed=0 PASS
+T4 truth-table row: expected=0 observed=0 PASS
+T5 truth-table row: expected=0 observed=0 PASS
+T6 truth-table row: expected=0 observed=0 PASS
+T7 truth-table row: expected=0 observed=0 PASS
+T8 truth-table row: expected=1 observed=1 PASS
+T9 truth-table row: expected=0 observed=0 PASS
+T10 truth-table row: expected=0 observed=0 PASS
+T11 truth-table row: expected=0 observed=0 PASS
+T12 truth-table row: expected=0 observed=0 PASS
+T13 truth-table row: expected=0 observed=0 PASS
+T14 truth-table row: expected=0 observed=0 PASS
+T15 truth-table row: expected=0 observed=0 PASS
+T16 truth-table row: expected=0 observed=0 PASS
+set y: expected=1 observed=1 PASS
+disable clears: expected=0 observed=0 PASS
+set y again: expected=1 observed=1 PASS
+reset waits for edge: expected=1 observed=1 PASS
+reset applies on edge: expected=0 observed=0 PASS
+recovers after reset: expected=1 observed=1 PASS
+output is registered: expected=1 observed=1 PASS
+Summary: 24 PASS, 0 FAIL
+tb/tb_controller.v:44: $finish called at 231000 (1ps)

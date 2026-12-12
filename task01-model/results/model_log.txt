@@ -1,0 +1,20 @@
+T01 expected=0 observed=0 PASS
+T02 expected=0 observed=0 PASS
+T03 expected=0 observed=0 PASS
+T04 expected=0 observed=0 PASS
+T05 expected=0 observed=0 PASS
+T06 expected=0 observed=0 PASS
+T07 expected=0 observed=0 PASS
+T08 expected=1 observed=1 PASS
+T09 expected=0 observed=0 PASS
+T10 expected=0 observed=0 PASS
+T11 expected=0 observed=0 PASS
+T12 expected=0 observed=0 PASS
+T13 expected=0 observed=0 PASS
+T14 expected=0 observed=0 PASS
+T15 expected=0 observed=0 PASS
+T16 expected=0 observed=0 PASS
+VALIDATION T01 input={'case_id': 'V01', 'reset': '0', 'enable': '1', 'input_a': '1', 'input_b': '1', 'expected_output': '1'} expected=[y=1] observed=[y=1] PASS
+VALIDATION T02 input={'case_id': 'V01', 'reset': '0', 'enable': '1', 'input_a': '1', 'input_b': '', 'expected_output': '1'} expected=[REJECTED: C1 missing input_b] observed=[REJECTED: C1 missing input_b] PASS
+VALIDATION T03 input={'case_id': 'V01', 'reset': '0', 'enable': '1', 'input_a': '2', 'input_b': '1', 'expected_output': '1'} expected=[REJECTED: C2 input_a='2' not binary] observed=[REJECTED: C2 input_a='2' not binary] PASS
+Summary: 19 PASS, 0 FAIL

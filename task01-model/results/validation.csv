@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,y=1,y=1,PASS,results/model_log.txt
+T02,Missing input_b,REJECTED: C1 missing input_b,REJECTED: C1 missing input_b,PASS,results/model_log.txt
+T03,Constraint violation input_a=2,REJECTED: C2 input_a='2' not binary,REJECTED: C2 input_a='2' not binary,PASS,results/model_log.txt
